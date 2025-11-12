@@ -518,6 +518,8 @@ def main():
     """Main function with CLI interface"""
     import argparse
     
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(
         description='Import CSV data to database with flexible table handling',
         formatter_class=argparse.RawDescriptionHelpFormatter,
